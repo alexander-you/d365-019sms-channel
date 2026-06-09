@@ -24,6 +24,10 @@ appsettings.*.json
 out/*.zip
 *.msapp
 
+# Distributable solution packages ARE tracked (managed + unmanaged) under dist/
+!dist/
+!dist/*.zip
+
 # Secrets — never commit
 *.secret
 secrets.json
