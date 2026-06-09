@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "Dataverse:Url": "https://demo-contact-center-en.crm4.dynamics.com",
+    "Dataverse:ClientId": "<app-registration-client-id>",
+    "Dataverse:ClientSecret": "<app-registration-client-secret>",
+    "Channel:DefinitionId": "<msdyn_channeldefinition-guid>",
+    "Push:Secret": "<shared-secret-also-configured-on-019>"
+  }
+}

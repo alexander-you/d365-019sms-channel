@@ -1,0 +1,56 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ImportExportXml xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" OrganizationVersion="9.2.26052.150" OrganizationSchemaType="Full" CRMServerServiceabilityVersion="9.2.26052.00150">
+  <Entities />
+  <Roles />
+  <Workflows />
+  <FieldSecurityProfiles />
+  <Templates />
+  <EntityMaps />
+  <EntityRelationships />
+  <OrganizationSettings />
+  <optionsets />
+  <CustomControls />
+  <SolutionPluginAssemblies />
+  <EntityDataProviders />
+  <msdyn_channeldefinitions>
+    <msdyn_channeldefinition msdyn_channeldefinitionid="f80042c6-59c2-4ff4-9d97-f2a8ff5eecf8">
+      <iscustomizable>1</iscustomizable>
+      <msdyn_channeldefinitionaccountexternalentity>alex_smsaccount</msdyn_channeldefinitionaccountexternalentity>
+      <msdyn_channeldefinitionaccountexternalformid>1ca3ad6e-f89b-40a0-b254-dcef1ddd4b59</msdyn_channeldefinitionaccountexternalformid>
+      <msdyn_channeldefinitionexternalentity>alex_smsinstance</msdyn_channeldefinitionexternalentity>
+      <msdyn_channeldefinitionexternalformid>f1683812-762e-4702-ba68-c6343c292cf8</msdyn_channeldefinitionexternalformid>
+      <msdyn_channeltype>SMS</msdyn_channeltype>
+      <msdyn_description>Israeli local SMS provider - https://019sms.co.il/</msdyn_description>
+      <msdyn_displayname>019sms</msdyn_displayname>
+      <msdyn_hasdeliveryreceipt>1</msdyn_hasdeliveryreceipt>
+      <msdyn_hasinbound>1</msdyn_hasinbound>
+      <msdyn_outboundendpointurltemplate>/alex_Outbound</msdyn_outboundendpointurltemplate>
+      <msdyn_specialconsentrequired>0</msdyn_specialconsentrequired>
+      <msdyn_supportsaccount>1</msdyn_supportsaccount>
+      <msdyn_supportsattachment>0</msdyn_supportsattachment>
+      <msdyn_supportsbinary>0</msdyn_supportsbinary>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </msdyn_channeldefinition>
+  </msdyn_channeldefinitions>
+  <msdyn_channelmessageparts>
+    <msdyn_channelmessagepart msdyn_channelmessagepartid="8ab0a91c-a811-4777-af7c-2c525a4211b9">
+      <iscustomizable>1</iscustomizable>
+      <msdyn_channeldefinitionid>
+        <msdyn_channeldefinitionid>f80042c6-59c2-4ff4-9d97-f2a8ff5eecf8</msdyn_channeldefinitionid>
+      </msdyn_channeldefinitionid>
+      <msdyn_description>Text part of SMS</msdyn_description>
+      <msdyn_displayname>Text</msdyn_displayname>
+      <msdyn_isrequired>1</msdyn_isrequired>
+      <msdyn_maxlength>1000</msdyn_maxlength>
+      <msdyn_name>text</msdyn_name>
+      <msdyn_type>192350000</msdyn_type>
+      <statecode>0</statecode>
+      <statuscode>1</statuscode>
+    </msdyn_channelmessagepart>
+  </msdyn_channelmessageparts>
+  <Languages>
+    <Language>1033</Language>
+    <Language>1037</Language>
+  </Languages>
+</ImportExportXml>

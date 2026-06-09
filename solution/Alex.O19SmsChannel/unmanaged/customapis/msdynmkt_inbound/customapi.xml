@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<customapi uniquename="alex_Inbound">
+  <allowedcustomprocessingsteptype>0</allowedcustomprocessingsteptype>
+  <bindingtype>0</bindingtype>
+  <boundentitylogicalname></boundentitylogicalname>
+  <description default="Inbound custom api">
+    <label description="Inbound custom api" languagecode="1033" />
+  </description>
+  <displayname default="InboundCustomApi">
+    <label description="InboundCustomApi" languagecode="1033" />
+  </displayname>
+  <executeprivilegename></executeprivilegename>
+  <iscustomizable>0</iscustomizable>
+  <isfunction>0</isfunction>
+  <isprivate>0</isprivate>
+  <name>InboundCustomApi</name>
+  <plugintypeid>
+    <plugintypeid>529cd44f-6db8-4131-9c45-172d7b2e48c7</plugintypeid>
+  </plugintypeid>
+  <workflowsdkstepenabled>0</workflowsdkstepenabled>
+  <statecode>1</statecode>
+  <statuscode>2</statuscode>
+</customapi>

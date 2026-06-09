@@ -1,0 +1,13 @@
+<environmentvariabledefinition schemaname="alex_RelayBaseUrl">
+  <description default="Base URL of the Azure Function relay (delivery reports and inbound) for the 019 SMS channel. Set the value per environment to the deployed Function App base URL.">
+    <label description="Base URL of the Azure Function relay (delivery reports and inbound) for the 019 SMS channel. Set the value per environment to the deployed Function App base URL." languagecode="1033" />
+  </description>
+  <displayname default="SMS CIJ A019 Alex - Relay Base URL">
+    <label description="SMS CIJ A019 Alex - Relay Base URL" languagecode="1033" />
+  </displayname>
+  <introducedversion>1.0.0.0</introducedversion>
+  <iscustomizable>1</iscustomizable>
+  <isrequired>0</isrequired>
+  <secretstore>0</secretstore>
+  <type>100000000</type>
+</environmentvariabledefinition>

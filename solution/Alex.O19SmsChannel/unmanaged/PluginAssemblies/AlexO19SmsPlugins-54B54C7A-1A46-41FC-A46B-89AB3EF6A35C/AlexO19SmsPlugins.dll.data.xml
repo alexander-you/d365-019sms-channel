@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PluginAssembly FullName="Alex.O19Sms.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=00f48c25395c400e" CustomizationLevel="1" PluginAssemblyId="54b54c7a-1a46-41fc-a46b-89ab3ef6a35c" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <IsolationMode>2</IsolationMode>
+  <SourceType>0</SourceType>
+  <IntroducedVersion>1.0</IntroducedVersion>
+  <FileName>/PluginAssemblies/AlexO19SmsPlugins-54B54C7A-1A46-41FC-A46B-89AB3EF6A35C/AlexO19SmsPlugins.dll</FileName>
+  <IsCustomizable>0</IsCustomizable>
+  <PluginTypes>
+    <PluginType AssemblyQualifiedName="Alex.O19Sms.Plugins.DeliveryReportPlugin, Alex.O19Sms.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=00f48c25395c400e" PluginTypeId="f73e3ad2-4de4-417f-8248-92a5ce45f3b3" Name="Alex.O19Sms.Plugins.DeliveryReportPlugin">
+      <FriendlyName>f73e3ad2-4de4-417f-8248-92a5ce45f3b31.0.0.0</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Alex.O19Sms.Plugins.InboundPlugin, Alex.O19Sms.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=00f48c25395c400e" PluginTypeId="529cd44f-6db8-4131-9c45-172d7b2e48c7" Name="Alex.O19Sms.Plugins.InboundPlugin">
+      <FriendlyName>529cd44f-6db8-4131-9c45-172d7b2e48c71.0.0.0</FriendlyName>
+    </PluginType>
+    <PluginType AssemblyQualifiedName="Alex.O19Sms.Plugins.OutboundPlugin, Alex.O19Sms.Plugins, Version=1.0.0.0, Culture=neutral, PublicKeyToken=00f48c25395c400e" PluginTypeId="d9867212-932c-482f-a3ee-da83b1656257" Name="Alex.O19Sms.Plugins.OutboundPlugin">
+      <FriendlyName>d9867212-932c-482f-a3ee-da83b16562571.0.0.0</FriendlyName>
+    </PluginType>
+  </PluginTypes>
+</PluginAssembly>

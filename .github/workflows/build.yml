@@ -1,0 +1,36 @@
+name: build
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: |
+            8.0.x
+
+      - name: Build plug-in assembly
+        run: dotnet build src/Alex.O19Sms.Plugins/Alex.O19Sms.Plugins.csproj -c Release
+
+      - name: Build relay
+        run: dotnet build relay/Alex.O19Sms.Relay/Alex.O19Sms.Relay.csproj -c Release
+
+      - name: Publish relay
+        run: dotnet publish relay/Alex.O19Sms.Relay/Alex.O19Sms.Relay.csproj -c Release -o out/relay
+
+      - name: Upload relay artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: relay
+          path: out/relay

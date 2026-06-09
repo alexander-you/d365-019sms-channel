@@ -1,0 +1,41 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+out/
+*.user
+*.suo
+.vs/
+
+# .NET
+project.lock.json
+*.nupkg
+*.snupkg
+
+# Azure Functions
+local.settings.json
+bin
+obj
+appsettings.*.json
+.azure/
+
+# Packed solution artifacts (built from source)
+out/*.zip
+*.msapp
+
+# Secrets — never commit
+*.secret
+secrets.json
+.env
+scripts/dev/.secrets/
+**/local.settings.json
+
+# Reference sample (extracted from the Microsoft zip; not part of our source)
+SampleSmsChannel/
+SampleSmsChannel-*.zip
+
+# OS / editor
+Thumbs.db
+.DS_Store
+*.swp
