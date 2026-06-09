@@ -77,8 +77,9 @@ Full index: [docs/README.md](docs/README.md).
 ./scripts/import.ps1
 ```
 
-> **Just want to install it?** Pre-built packages are in [`dist/`](dist/) —
-> `Alex.O19SmsChannel_managed.zip` (production) and `Alex.O19SmsChannel_unmanaged.zip` (dev).
+> **Just want to install it?** Download pre-built packages from the
+> [latest Release](../../releases/latest) — `Alex.O19SmsChannel_managed.zip` (production) and
+> `Alex.O19SmsChannel_unmanaged.zip` (development).
 
 See [docs/setup.md](docs/setup.md) for the **admin onboarding** flow (paste token + configure push URLs).
 

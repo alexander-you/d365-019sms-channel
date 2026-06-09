@@ -40,6 +40,10 @@ pac auth create --url https://<your-env>.crm4.dynamics.com
 ./scripts/import.ps1 -Managed     # omit -Managed in your own dev environment
 ```
 
+> Or download the pre-built `Alex.O19SmsChannel_managed.zip` from the
+> [latest GitHub Release](../../releases/latest) and import it via
+> **Power Apps → Solutions → Import solution** (no build required).
+
 Verify after import:
 - Entities `alex_smsaccount` and `alex_smsinstance` exist.
 - Custom APIs `alex_Outbound`, `alex_DeliveryReport`, `alex_Inbound` exist.
