@@ -5,9 +5,11 @@
     <entity Name="alex_smsaccount">
       <LocalizedNames>
         <LocalizedName description="Sample Sms Channel instance account" languagecode="1033" />
+        <LocalizedName description="חשבון SMS" languagecode="1037" />
       </LocalizedNames>
       <LocalizedCollectionNames>
         <LocalizedCollectionName description="Sample Sms Channel instance accounts" languagecode="1033" />
+        <LocalizedCollectionName description="חשבונות SMS" languagecode="1037" />
       </LocalizedCollectionNames>
       <Descriptions>
         <Description description="" languagecode="1033" />
@@ -48,6 +50,7 @@
           <Length>8000</Length>
           <displaynames>
             <displayname description="API Token" languagecode="1033" />
+            <displayname description="טוקן API" languagecode="1037" />
           </displaynames>
           <Descriptions>
             <Description description="" languagecode="1033" />
@@ -88,9 +91,11 @@
           <Length>200</Length>
           <displaynames>
             <displayname description="Name" languagecode="1033" />
+            <displayname description="שם" languagecode="1037" />
           </displaynames>
           <Descriptions>
             <Description description="The name of the custom entity." languagecode="1033" />
+            <Description description="שם הישות המותאמת." languagecode="1037" />
           </Descriptions>
         </attribute>
         <attribute PhysicalName="alex_PhoneMode">
@@ -130,22 +135,26 @@
             <IsCustomizable>1</IsCustomizable>
             <displaynames>
               <displayname description="Phone Mode (Israel | E.164)" languagecode="1033" />
+              <displayname description="מצב טלפון (ישראל | E.164)" languagecode="1037" />
             </displaynames>
             <options>
               <option value="1" ExternalValue="" IsHidden="0">
                 <labels>
                   <label description="E.164" languagecode="1033" />
+                  <label description="E.164" languagecode="1037" />
                 </labels>
               </option>
               <option value="0" ExternalValue="" IsHidden="0">
                 <labels>
                   <label description="Israel" languagecode="1033" />
+                  <label description="ישראל" languagecode="1037" />
                 </labels>
               </option>
             </options>
           </optionset>
           <displaynames>
             <displayname description="Phone Mode (Israel | E.164)" languagecode="1033" />
+            <displayname description="מצב טלפון (ישראל | E.164)" languagecode="1037" />
           </displaynames>
         </attribute>
         <attribute PhysicalName="alex_smsaccountId">
@@ -223,22 +232,26 @@
             <IsCustomizable>1</IsCustomizable>
             <displaynames>
               <displayname description="Test Mode" languagecode="1033" />
+              <displayname description="מצב בדיקה" languagecode="1037" />
             </displaynames>
             <options>
               <option value="1" ExternalValue="" IsHidden="0">
                 <labels>
                   <label description="Yes" languagecode="1033" />
+                  <label description="כן" languagecode="1037" />
                 </labels>
               </option>
               <option value="0" ExternalValue="" IsHidden="0">
                 <labels>
                   <label description="No" languagecode="1033" />
+                  <label description="לא" languagecode="1037" />
                 </labels>
               </option>
             </options>
           </optionset>
           <displaynames>
             <displayname description="Test Mode" languagecode="1033" />
+            <displayname description="מצב בדיקה" languagecode="1037" />
           </displaynames>
         </attribute>
         <attribute PhysicalName="alex_username">
@@ -276,6 +289,7 @@
           <Length>200</Length>
           <displaynames>
             <displayname description="Username" languagecode="1033" />
+            <displayname description="שם משתמש" languagecode="1037" />
           </displaynames>
           <Descriptions>
             <Description description="" languagecode="1033" />

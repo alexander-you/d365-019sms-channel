@@ -10,6 +10,7 @@
         <tab verticallayout="true" id="{09f58579-0377-44f4-84c0-8461868806f3}" IsUserDefined="1">
           <labels>
             <label description="General" languagecode="1033" />
+            <label description="כללי" languagecode="1037" />
           </labels>
           <columns>
             <column width="100%">
@@ -17,12 +18,14 @@
                 <section showlabel="false" showbar="false" IsUserDefined="0" id="{f1bccdca-e942-4dfb-adc4-614dcaea2f94}">
                   <labels>
                     <label description="General" languagecode="1033" />
+                    <label description="כללי" languagecode="1037" />
                   </labels>
                   <rows>
                     <row>
                       <cell id="{a1b2c3d4-1111-4a01-9e4d-40259d6cc801}" showlabel="true" locklevel="0">
                         <labels>
                           <label description="Source (Sender ID)" languagecode="1033" />
+                          <label description="מקור (מזהה שולח)" languagecode="1037" />
                         </labels>
                         <control id="alex_source" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="alex_source" disabled="false" />
                       </cell>

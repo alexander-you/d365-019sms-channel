@@ -10,6 +10,7 @@
         <tab verticallayout="true" id="{ed45df4e-c61c-455b-86ac-4ec7a94edac2}" IsUserDefined="1">
           <labels>
             <label description="General" languagecode="1033" />
+            <label description="כללי" languagecode="1037" />
           </labels>
           <columns>
             <column width="100%">
@@ -17,12 +18,14 @@
                 <section showlabel="false" showbar="false" IsUserDefined="0" id="{e9ed1c09-3ae3-46cb-b432-f1ecd0e6920a}">
                   <labels>
                     <label description="General" languagecode="1033" />
+                    <label description="כללי" languagecode="1037" />
                   </labels>
                   <rows>
                     <row>
                       <cell id="{000a7ee0-511a-302e-7bd9-2a995273bd8b}" showlabel="true" locklevel="0">
                         <labels>
                           <label description="Username" languagecode="1033" />
+                          <label description="שם משתמש" languagecode="1037" />
                         </labels>
                         <control id="alex_username" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="alex_username" disabled="false" />
                       </cell>
@@ -31,6 +34,7 @@
                       <cell id="{22dce693-1522-0aba-de49-b0a6561b3b12}" showlabel="true" locklevel="0">
                         <labels>
                           <label description="API Token" languagecode="1033" />
+                          <label description="טוקן API" languagecode="1037" />
                         </labels>
                         <control id="alex_apitoken" classid="{4273EDBD-AC1D-40d3-9FB2-095C621B552D}" datafieldname="alex_apitoken" disabled="false" />
                       </cell>
@@ -39,6 +43,7 @@
                       <cell id="{35cd37af-4cb2-49e3-87f3-6f50a743b3af}" showlabel="true" locklevel="0">
                         <labels>
                           <label description="Phone Mode (Israel | E.164)" languagecode="1033" />
+                          <label description="מצב טלפון (ישראל | E.164)" languagecode="1037" />
                         </labels>
                         <control id="alex_phonemode" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="alex_phonemode" disabled="false" />
                       </cell>
@@ -47,6 +52,7 @@
                       <cell id="{b858b92c-79b1-4198-8483-b1c90bba485a}" showlabel="true" locklevel="0">
                         <labels>
                           <label description="Test Mode" languagecode="1033" />
+                          <label description="מצב בדיקה" languagecode="1037" />
                         </labels>
                         <control id="alex_testmode" classid="{67FAC785-CD58-4f9f-ABB3-4B7DDC6ED5ED}" datafieldname="alex_testmode" disabled="false" />
                       </cell>

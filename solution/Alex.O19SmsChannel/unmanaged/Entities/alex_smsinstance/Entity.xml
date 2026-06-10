@@ -5,9 +5,11 @@
     <entity Name="alex_smsinstance">
       <LocalizedNames>
         <LocalizedName description="Sample Sms channel instance" languagecode="1033" />
+        <LocalizedName description="מופע ערוץ SMS" languagecode="1037" />
       </LocalizedNames>
       <LocalizedCollectionNames>
         <LocalizedCollectionName description="Sample Sms channel instances" languagecode="1033" />
+        <LocalizedCollectionName description="מופעי ערוץ SMS" languagecode="1037" />
       </LocalizedCollectionNames>
       <Descriptions>
         <Description description="" languagecode="1033" />
@@ -48,9 +50,11 @@
           <Length>200</Length>
           <displaynames>
             <displayname description="Name" languagecode="1033" />
+            <displayname description="שם" languagecode="1037" />
           </displaynames>
           <Descriptions>
             <Description description="The name of the custom entity." languagecode="1033" />
+            <Description description="שם הישות המותאמת." languagecode="1037" />
           </Descriptions>
         </attribute>
         <attribute PhysicalName="alex_smsinstanceId">
@@ -126,9 +130,11 @@
           <Length>200</Length>
           <displaynames>
             <displayname description="Source (Sender ID)" languagecode="1033" />
+            <displayname description="מקור (מזהה שולח)" languagecode="1037" />
           </displaynames>
           <Descriptions>
             <Description description="The 019 sender ID (source) for outbound SMS. Max 11 chars." languagecode="1033" />
+            <Description description="מזהה השולח (source) של 019 להודעות יוצאות. עד 11 תווים." languagecode="1037" />
           </Descriptions>
         </attribute>
         <attribute PhysicalName="CreatedBy">
